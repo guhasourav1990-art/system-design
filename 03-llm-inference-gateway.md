@@ -76,4 +76,4 @@ flowchart LR
 - 🎯 **Target-state label:** this is a design. The throughput per replica is an assumption that changes a lot with model size and hardware, and must be measured before sizing anything real.
 
 ## Left out
-Fine-tuning, model evaluation, and the training platform. The build-it-yourself version of this design is in the `ai-infra-projects` repo.
+Fine-tuning, model evaluation, and the training platform.
