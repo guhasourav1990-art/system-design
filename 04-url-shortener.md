@@ -1,6 +1,6 @@
 # Design 04: URL shortener
 
-- **Status:** draft
+- **Status:** written
 - **Last reviewed:** 2026-11-15
 - **Ties to:** n/a (a classic, kept here because it teaches ID generation and read-heavy storage in the smallest possible system)
 

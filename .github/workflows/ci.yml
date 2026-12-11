@@ -1,0 +1,22 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Local links and headings resolve
+        run: python3 scripts/check_links.py .
+      - name: No macOS or editor junk committed
+        run: |
+          if git ls-files | grep -Ei '(^|/)(\.DS_Store|Thumbs\.db|\.idea/|\.vscode/)'; then
+            echo "junk files committed" >&2; exit 1
+          fi

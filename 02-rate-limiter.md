@@ -1,6 +1,6 @@
 # Design 02: Rate limiter for a shared platform
 
-- **Status:** draft
+- **Status:** written
 - **Last reviewed:** 2026-11-15
 - **Ties to:** platform defaults (every service behind the shared gateway gets a limit without writing code)
 

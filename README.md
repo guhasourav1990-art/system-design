@@ -4,8 +4,6 @@ Worked system designs for four areas I write about: **system design, cloud infra
 
 Everything here is original practice work. All numbers are **design targets from stated assumptions, not measurements**, and every account, name and value in the examples is a placeholder. Nothing describes any employer's systems.
 
-Worked designs, each written the way a real decision is: requirements, back-of-envelope numbers, the design, the trade-offs, how it fails, and what I would revisit. They are practice and reasoning, not reports of production results. All numbers are **design targets** unless stated otherwise.
-
 Designs link to each other where one builds on another.
 
 ## Method (every design follows [the template](template.md))
@@ -27,12 +25,15 @@ Designs link to each other where one builds on another.
 | 04 | [URL shortener](04-url-shortener.md) | ID generation, caching and read-heavy storage | n/a | ✅ written |
 | 05 | [News feed](05-news-feed.md) | Fan-out on write vs read | n/a | ✅ written |
 | 06 | [Distributed cache](06-distributed-cache.md) | Eviction, consistency, hot keys | Designs 02, 04, 05 | ✅ written |
-| 07 | Notification service | Queues, retries, idempotency, backpressure | n/a | 🎯 queued |
+| 07 | [Notification service](07-notification-service.md) | How do you deliver once, on the right channel, when every provider is slow or down? | Designs 02, 06 | ✅ written |
 | 08 | Payments ledger | Exactly-once effects and audit | n/a | 🎯 queued |
 | 09 | Chat | Ordering, presence, delivery guarantees | n/a | 🎯 queued |
 | 10 | Search | Indexing, ranking, freshness | n/a | 🎯 queued |
 
 ## Related
+
+- [platform-architecture](https://github.com/guhasourav1990-art/platform-architecture): the reference architectures these designs support.
+- [ai-infra-projects](https://github.com/guhasourav1990-art/ai-infra-projects): the build-it-yourself version of design 03.
 
 - [learn-by-building](https://github.com/guhasourav1990-art/learn-by-building): plain-language project guides, including an AIDLC explainer.
 

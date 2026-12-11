@@ -1,8 +1,8 @@
 # Design 01: Multi-region failover for a tiered platform
 
-- **Status:** draft
+- **Status:** written
 - **Last reviewed:** 2026-11-10
-- **Ties to:** none (a standalone design)
+- **Ties to:** [Recovery tiers and a multi-AZ baseline](https://github.com/guhasourav1990-art/platform-architecture/blob/main/docs/03-multi-account-ai-platform-aws/layers/06-disaster-recovery/adr/0001-recovery-tiers-and-multi-az-baseline.md), [Rebuild from code, replicate the hard parts](https://github.com/guhasourav1990-art/platform-architecture/blob/main/docs/03-multi-account-ai-platform-aws/layers/06-disaster-recovery/adr/0002-rebuild-from-code-and-replicate-the-hard-parts.md)
 
 ## The question
 When is a second region worth its cost, and how do you prove the failover works before you need it?
