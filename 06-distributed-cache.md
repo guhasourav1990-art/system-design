@@ -1,6 +1,6 @@
 # Design 06: Distributed cache
 
-- **Status:** draft
+- **Status:** written
 - **Last reviewed:** 2026-11-15
 - **Ties to:** Designs [02](02-rate-limiter.md), [04](04-url-shortener.md) and [05](05-news-feed.md) all lean on a cache; this is how that cache behaves
 

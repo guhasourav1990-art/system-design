@@ -1,6 +1,6 @@
 # Design 05: News feed
 
-- **Status:** draft
+- **Status:** written
 - **Last reviewed:** 2026-11-15
 - **Ties to:** n/a (the clearest example of choosing between work at write time and work at read time)
 

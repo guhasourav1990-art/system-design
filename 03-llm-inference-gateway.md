@@ -1,8 +1,8 @@
 # Design 03: LLM inference gateway for many teams
 
-- **Status:** draft
+- **Status:** written
 - **Last reviewed:** 2026-11-15
-- **Ties to:** [Design 02: rate limiter](02-rate-limiter.md)
+- **Ties to:** [AI operates only through the pull request path](https://github.com/guhasourav1990-art/platform-architecture/blob/main/docs/03-multi-account-ai-platform-aws/layers/08-ai-orchestrator/adr/0001-ai-operates-only-through-the-pull-request-path.md), [Design 02: rate limiter](02-rate-limiter.md)
 
 ## The question
 How do you serve many teams from shared model capacity, keep one team from starving the others, and say what each team spent?
@@ -76,4 +76,4 @@ flowchart LR
 - 🎯 **Target-state label:** this is a design. The throughput per replica is an assumption that changes a lot with model size and hardware, and must be measured before sizing anything real.
 
 ## Left out
-Fine-tuning, model evaluation, and the training platform.
+Fine-tuning, model evaluation, and the training platform. The build-it-yourself version of this design is in [ai-infra-projects](https://github.com/guhasourav1990-art/ai-infra-projects).
